@@ -62,4 +62,4 @@ Not applicable (offline Jupyter Notebook project).
 
 ---
 **Submitted by:** Huzaifa Khan  
-**Task:** OIBSIP Task 1
+**Task:** OIBSIP Task 2
