@@ -1,7 +1,7 @@
 OIBSIP PROJECT SUBMISSION DETAILS
 
 Student Name: Huzaifa Khan
-Task: Task 1
+Task: Task 2
 Project Title: Retail Sales Exploratory Data Analysis
 GitHub Repository: https://github.com/huzaifa-de/-OIBSIP
 Live Demo: Not applicable (offline Jupyter Notebook project)
