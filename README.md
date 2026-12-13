@@ -7,7 +7,7 @@ Data analysis and machine learning projects by **Huzaifa Khan**, completed for O
 | Task | Project | Focus | Folder |
 |---|---|---|---|
 | Level 1 · Task 1 | Retail Sales Exploratory Data Analysis | EDA and visualisation | [Open](HuzaifaKhan_Task1/Retail_Sales_EDA) |
-| Level 1 · Task 2 | To be added | | Not yet uploaded |
+| Level 1 · Task 2 | Retail Sales Exploratory Data Analysis | EDA and visualisation | [Open](Huzaifakhan_Task2/-OIBSIP/HuzaifaKhan_Task1/Retail_Sales_EDA) |
 | Level 2 · Task 1 | House Price Prediction | Regression modelling | [Open](HuzaifaKhan_Level2_Task1/HuzaifaKhan_Level2_Task1/House_Price_Prediction) |
 
 ---
@@ -36,9 +36,11 @@ Data analysis and machine learning projects by **Huzaifa Khan**, completed for O
 
 ---
 
-## 2. Level 1 · Task 2
+## 2. Retail Sales Exploratory Data Analysis (Level 1 · Task 2)
 
-Project files and details will be added once uploaded.
+This submission currently contains the **same dataset, analysis description and charts as Task 1**. See the section above for the work done and key findings.
+
+**Folder:** [Huzaifakhan_Task2/-OIBSIP/HuzaifaKhan_Task1/Retail_Sales_EDA](Huzaifakhan_Task2/-OIBSIP/HuzaifaKhan_Task1/Retail_Sales_EDA)
 
 ---
 
