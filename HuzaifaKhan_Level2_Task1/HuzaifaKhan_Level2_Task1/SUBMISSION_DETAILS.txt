@@ -1,0 +1,7 @@
+OIBSIP PROJECT SUBMISSION DETAILS
+
+Student Name: Huzaifa Khan
+Task: Level 2 - Task 1
+Project Title: Predicting House Prices with Linear Regression
+GitHub Repository: https://github.com/huzaifa-de/-OIBSIP
+Live Demo: Not applicable (offline Jupyter Notebook project)
